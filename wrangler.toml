@@ -1,0 +1,8 @@
+name = "business-eye-insights"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "business-eye-db"
+database_id = "17242dcc-040e-4913-914a-ef60d0cd104d"
